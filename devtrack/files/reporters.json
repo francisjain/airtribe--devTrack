@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Asha",
+    "email": "asha@x.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Don peter",
+    "email": "don@x.com",
+    "team": "Frontend"
+  },
+  {
+    "id": 3,
+    "name": "Akash peter",
+    "email": "aka@x.com",
+    "team": "Frontend"
+  },
+  {
+    "id": 1,
+    "name": "Asha",
+    "email": "asha@x.com",
+    "team": "backend"
+  }
+]
